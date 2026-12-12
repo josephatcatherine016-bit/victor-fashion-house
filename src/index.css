@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --color-rust-hearth: #892500;
+  --color-blush-whisper: #ea9195;
+  --color-linen: #ffffff;
+  --color-raw-silk: #f9f6f2;
+  --color-sand-plaster: #eee5d9;
+  --color-charcoal-ink: #0e0e0e;
+  --color-stone: #868686;
+  --color-ash: #b7b7b7;
+  --color-frost: #d7d7d7;
+
+  --font-raleway: "Raleway", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-poppins: "Poppins", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Poppins", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-sans: "Raleway", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-raleway);
+    scroll-behavior: smooth;
+    color: #0e0e0e;
+    background-color: #f9f6f2;
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-poppins);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

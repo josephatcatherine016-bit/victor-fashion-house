@@ -1,0 +1,6 @@
+{
+  "name": "Victor Fashion Empire",
+  "description": "Nigerian fashion and tailoring brand specializing in traditional Nigerian native wears and modern men's clothing — Elegance in Every Stitch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
